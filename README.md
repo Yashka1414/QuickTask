@@ -1,6 +1,8 @@
 # ClientOps – Business & Task Management System
 
 A full-stack business management application designed to organize and manage clients, projects, employees, and tasks through a centralized dashboard.
+**Live Demo:** 
+https://quick-task-bay.vercel.app/
 
 ## Overview
 
